@@ -1,0 +1,78 @@
+*{
+    margin:0px;
+    border:0px;
+    box-sizing:border-box;
+    }
+.footerbox p{
+    width:100vw;
+    height:30x;
+    background-color: burlywood;
+    font-size: 27px;
+    border-color: 10px solid orange;
+    text-align: center;
+    color: brown;
+
+
+}
+.contentbox{
+    width:70%;
+    height: 100%;
+    border:2px solid brown;
+    background-color: azure;
+    margin:auto;
+    display: flex;
+    flex-direction:column;
+    gap:100px;
+    padding:50px;
+}
+#NavList{
+    list-style: none;
+    font-size: 2rem;
+    display:flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+
+
+.container{
+    width:100vw;
+    height:120vh;
+
+}
+.NavContainer{
+    width:100vw;
+    height:30vh;
+    background-color:burlywood;
+    display:flex;
+    justify-content: center;
+    border-bottom: 3px groove orange;
+    
+}
+#BrandName{
+    font-size: 4rem;
+    color: brown;
+    /* font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; */
+
+}
+
+.tab{
+   list-style: none;
+}
+#NavList2{
+    display:flex;
+    justify-content:last baseline;
+    list-style: none;
+}
+#lst{
+    display: flex;
+    gap 10px;
+}
+.box1{
+    display: flex;
+    flex-direction: row;
+}
+.box2{
+    display: flex;
+    flex-direction: row;
+}
